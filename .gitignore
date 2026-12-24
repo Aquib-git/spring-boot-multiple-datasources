@@ -1,0 +1,48 @@
+# ---------- Build output ----------
+target/
+bin/
+build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Keep the Maven wrapper tracked
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+# ---------- IntelliJ IDEA ----------
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ---------- Eclipse / STS ----------
+.settings/
+.classpath
+.project
+.factorypath
+.metadata/
+.apt_generated
+.springBeans
+.sts4-cache
+
+# ---------- VS Code ----------
+.vscode/
+
+# ---------- NetBeans ----------
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ---------- Logs & JVM crash files ----------
+*.log
+hs_err_pid*
+replay_pid*
+
+# ---------- Misc ----------
+node_modules/
+HELP.md
+.env
+.DS_Store
+Thumbs.db
